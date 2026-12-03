@@ -85,7 +85,9 @@ while read -r dir rql expected rest; do
   else
     fail "$name" "$(diff "$TMP/want" "$TMP/got" 2>&1 || true)"
   fi
-done <"$PLC/test/golden.txt"
+done <<EOF
+$(tr -d '\r' <"$PLC/test/golden.txt")
+EOF
 
 echo
 echo "== Error reporting"

@@ -53,6 +53,7 @@ Output:
 <http://example.org/baz/carol> <http://example.org/ont/hasAge> 21 .
 <http://example.org/baz/eve> <http://example.org/ont/hasAge> 25 .
 <http://example.org/baz/frank> <http://example.org/ont/hasAge> 21 .
+<http://example.org/baz/grace> <http://example.org/ont/hasAge> 100 .
 ```
 
 With Stack: `stack exec -- plc-exe t2.rql`.
